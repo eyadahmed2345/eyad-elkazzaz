@@ -1,0 +1,7 @@
+{
+  "name": "Home work solver",
+  "description": "A powerful and clean QR code and barcode scanner for your browser.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
